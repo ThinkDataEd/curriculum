@@ -1,6 +1,6 @@
 # curriculum.thinkdataed.org
  
-# Introduction to Data Science Curriculum v_5.0
+# Introduction to Data Science Curriculum
 
 ## MkDocs Commands
 
