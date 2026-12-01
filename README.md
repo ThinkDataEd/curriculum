@@ -62,4 +62,4 @@ For full documentation visit [mkdocs.org](https://mkdocs.org).
 	
 ## Note
 
-This note is available at repo https://github.com/IDSUCLA/curriculum
+This note is available at repo https://github.com/ThinkDataEd/curriculum
