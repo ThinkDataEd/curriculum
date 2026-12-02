@@ -25,7 +25,7 @@ computational tool R through the interface of RStudio. Standard graphical displa
 scatterplots will be introduced in RStudio, as well as measures of center and spread.
 
 ###**<u>Focus Statistics CCSS-M</u>**
-S-ID 1. Represent data with plots on the real number line (dotplots, histograms, and boxplots).
+S-ID 1: Represent data with plots on the real number line (dotplots, histograms, and boxplots).
 
 S-ID 2: Use statistics appropriate to the shape of the data distribution to compare center (median,
 mean) of two or more different data sets (measures of spread will be studied in Unit 2).
@@ -33,14 +33,14 @@ mean) of two or more different data sets (measures of spread will be studied in 
 S-ID 3: Interpret differences in shape, center, and spread in the context of the data sets,
 accounting for possible effects of extreme data points (outliers).
 
-S-ID 5. Summarize categorical data for two categories in two-way frequency tables. Interpret
+S-ID 5: Summarize categorical data for two categories in two-way frequency tables. Interpret
 relative frequencies in the context of the data (joint, marginal, and conditional relative
 frequencies). Recognize possible associations and trends in the data.
 
-S-ID 6. Represent data on two quantitative variables on a scatterplot, and describe how the
+S-ID 6: Represent data on two quantitative variables on a scatterplot, and describe how the
 variables are related.
 
-S-IC 6. Evaluate reports based on data.\*
+S-IC 6: Evaluate reports based on data.\*
 \*This standard is woven throughout the course. It is a recurring standard for every unit.
 
 ###**<u>Focus Standards for Mathematical Practices</u>**
@@ -99,22 +99,22 @@ sets.
 S-ID 3: Interpret differences in shape, center, and spread in the context of the data sets,
 accounting for possible effects of extreme data points (outliers).
 
-S-ID 4. Use the mean and standard deviation of a data set to fit it to a normal distribution and to
+S-ID 4: Use the mean and standard deviation of a data set to fit it to a normal distribution and to
 estimate population percentages. Understand that there are data sets for which such a
 procedure is not appropriate. Use calculators, spreadsheets, and tables to estimate areas
 under the normal curve.
 
-S-IC 2. Decide if a specified model is consistent with results from a given data-generating
+S-IC 2: Decide if a specified model is consistent with results from a given data-generating
 process, e.g., using simulation.
 
-S-IC 6. Evaluate reports based on data.\*
+S-IC 6: Evaluate reports based on data.\*
 \*This standard is woven throughout the course. It is a recurring standard for every unit.
 
-S-CP 2. Understand that two events A and B are independent if the probability of A and B
+S-CP 2: Understand that two events A and B are independent if the probability of A and B
 occurring together is the product of their probabilities, and use this characterization to
 determine if they are independent.
 
-S-CP 9. (+) Use permutations to perform [informal] inference.
+S-CP 9: (+) Use permutations to perform [informal] inference.
 \*This standard will be addressed in the context of data science.
 
 ###**<u>Focus SMPs</u>**
@@ -168,13 +168,13 @@ representation. Students enhance computing skills by learning about modern data 
 learning to "scrape" data stored in XML format.
 
 ###**<u>Focus Statistics CCSS-M</u>**
-S-IC 1. Understand statistics as a process for making inferences about population parameters
+S-IC 1: Understand statistics as a process for making inferences about population parameters
 based on a random sample from that population.
 
-S-IC 3. Recognize the purposes of and differences among sample surveys, experiments, and
+S-IC 3: Recognize the purposes of and differences among sample surveys, experiments, and
 observational studies; explain how randomization relates to each.
 
-S-IC 6. Evaluate reports based on data.\*
+S-IC 6: Evaluate reports based on data.\*
 \*This standard is woven throughout the course. It is a recurring standard for every unit.
 
 ###**<u>Focus SMPs</u>**
@@ -224,10 +224,10 @@ to be metacognitive about the process of inventing and testing a model, ask ques
 the process, and recognize the iterative nature of modeling.
 
 ###**<u>Focus Statistics Standards</u>**
-S-IC 2. Decide if a specified model is consistent with results from a given data-generating
+S-IC 2: Decide if a specified model is consistent with results from a given data-generating
 process, e.g., using simulation.
 
-S-ID 6. Represent data on two quantitative variables on a scatter plot, and describe how the
+S-ID 6: Represent data on two quantitative variables on a scatter plot, and describe how the
 variables are related.
 
 <ul style="list-style-type:none">
@@ -244,12 +244,12 @@ variables are related.
     </li>
 </ul>
 
-S-ID 7. Interpret the slope (rate of change) and the intercept (constant term) of a linear model in
+S-ID 7: Interpret the slope (rate of change) and the intercept (constant term) of a linear model in
 the context of the data.
 
-S-ID 8. Compute (using technology) and interpret the correlation coefficient of a linear fit.
+S-ID 8: Compute (using technology) and interpret the correlation coefficient of a linear fit.
 
-S-IC 6. Evaluate reports based on data.\*
+S-IC 6: Evaluate reports based on data.\*
 \*This standard is woven throughout the course. It is a recurring standard for every unit.
 
 ###**<u>Focus SMPs</u>**
