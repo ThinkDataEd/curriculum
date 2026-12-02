@@ -22,7 +22,7 @@ For full documentation visit [mkdocs.org](https://mkdocs.org).
 
     mkdocs.yml    # main config file.
     docs/         # source code folder
-	    IDS_Curriculum_v_5.0/     		# pdf files	(for download and preview)
+	    IDS_Curriculum/     # pdf files	(for download and preview)
         XX.md     # a page for a lesson.
         ...       # Other markdown pages, images and other files.
     site/         # Generated website folder
