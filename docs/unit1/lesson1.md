@@ -18,7 +18,7 @@ Students will understand what are data, how they are collected, and possible eff
 <br> **<u>Note:</u>** MUST be available for every
 lesson
 
-3. *Data Diary* handout ([LMR_U1_L1](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L1.pdf))
+3. *Data Diary* handout ([LMR_U1_L1](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L1.pdf))
 
 4. Video: *Terms and Conditions* found at:<br>
     [https://www.youtube.com/watch?v=ZcjtEKNP05c](https://www.youtube.com/watch?v=ZcjtEKNP05c "https://www.youtube.com/watch?v=ZcjtEKNP05c"){:target="_blank"}
@@ -57,7 +57,7 @@ lesson
     [https://www.youtube.com/watch?v=XvSA-6BJkx4](https://www.youtube.com/watch?v=XvSA-6BJkx4 "https://www.youtube.com/watch?v=XvSA-6BJkx4"){:target="_blank"}
 
 2. In pairs, ask students to discuss the following question using the *TPS* strategy (see [Instructional
-Strategies](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_Instructional Strategies.pdf) in [Teacher Resources](../download/resources.md)):
+Strategies](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_Instructional Strategies.pdf) in [Teacher Resources](../download/resources.md)):
 
     100. How do you think Target knew about the daughter? In other words, how did Target know
     the daughter was pregnant before her father did? <span style="color:grey">***Answer: Target used the information
@@ -85,10 +85,10 @@ collected about us as individuals that could be used to see the patterns in our 
 Inform the students that they will learn about their own data trails by keeping a data diary and
 logging entries over the next 24 hours. It is likely that students do not realize how often they leave a data trail or what information is being collected about them on a regular basis.
 
-5. Distribute the *Data Diary* handout ([LMR_U1_L1](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L1.pdf)) and be sure to go over the instructions, along with
+5. Distribute the *Data Diary* handout ([LMR_U1_L1](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L1.pdf)) and be sure to go over the instructions, along with
 the first example to give the students an idea of how to proceed.  
 
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L1.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U1_L1](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L1.pdf)</div>  
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L1.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U1_L1](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L1.pdf)</div>  
 
 
 6. Inform the students that you will collect the handouts during the next class in order to assess their

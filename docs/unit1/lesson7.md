@@ -13,7 +13,7 @@ also about privacy issues and photo ethics when collecting and sharing data.
 3. Login information (username and password) for each student—**generated and ready for
 distribution prior to the lesson**
 
-4. *Food Habits Campaign* guidelines ([LMR_U1_Campaign_Food_Habits](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_Campaign_Food_Habits.pdf))
+4. *Food Habits Campaign* guidelines ([LMR_U1_Campaign_Food_Habits](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_Campaign_Food_Habits.pdf))
 
 5. **<u>Optional:**</u> You can show [this video](https://www.youtube.com/embed/hksbF5QWY2E) to demonstrate to students how to take a survey using the browser or [this video](https://www.youtube.com/embed/tGK3Am6-BQo?si=ao-4w6pM6vSzcKkr) for the app.
 

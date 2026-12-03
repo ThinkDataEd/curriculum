@@ -19,9 +19,9 @@ key-findings-from-pew-research-center-surveys/](https://www.pewresearch.org/shor
 key-findings-from-pew-research-center-surveys/ "https://www.pewresearch.org/short-reads/2023/04/24/teens-and-social-media-
 key-findings-from-pew-research-center-surveys/")
 
-5. K-L-W Graphic Organizer ([LMR_TR_K-L-W Chart](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_K-L-W Chart.pdf))
+5. K-L-W Graphic Organizer ([LMR_TR_K-L-W Chart](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_K-L-W Chart.pdf))
 
-6. *Time Use Campaign* guidelines ([LMR_U1_Campaign_Time_Use](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_Campaign_Time_Use.pdf))
+6. *Time Use Campaign* guidelines ([LMR_U1_Campaign_Time_Use](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_Campaign_Time_Use.pdf))
 
 ###**Vocabulary:**
 [evaluate](../../vocabulary/unit1/#evaluate "to think critically"){ .md-button }
@@ -65,7 +65,7 @@ following questions (display questions to students):
 share with the class. In a *Whip Around*, ask each pair to share their finding.
 
 7. Inform students that they will continue to investigate Americans’ daily time use. Using the [KLW
-graphic organizer](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_K-L-W Chart.pdf), read out loud the title of *The Washington Post* article: *Teens Are Spending
+graphic organizer](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_K-L-W Chart.pdf), read out loud the title of *The Washington Post* article: *Teens Are Spending
 More Time Consuming Social Media*, *On Mobile Devices*. Ask them to write what they know
 about the topic in the Know column.
 
@@ -75,7 +75,7 @@ about the topic in the Know column.
 8. Next, ask students to read the article individually:<br>
     [https://www.pewresearch.org/short-reads/2023/04/24/teens-and-social-media-key-findings-from-pew-research-center-surveys/](https://www.pewresearch.org/short-reads/2023/04/24/teens-and-social-media-key-findings-from-pew-research-center-surveys/ "https://www.pewresearch.org/short-reads/2023/04/24/teens-and-social-media-key-findings-from-pew-research-center-surveys/")
 
-9. As they read, students may complete the Learn column of the [KLW graphic organizer](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_K-L-W Chart.pdf).
+9. As they read, students may complete the Learn column of the [KLW graphic organizer](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_K-L-W Chart.pdf).
 
 10. Ask students to complete the Want to Learn column when they finish reading the article.
 
@@ -96,10 +96,10 @@ about the topic in the Know column.
 
     100. What are some statistics that the article used to make the claim(s)? <span style="color:grey">***Examples include: Two-thirds of teens report using TikTok, followed by roughly six-in-ten who say they use Instagram (62%) and Snapchat (59%). Six-in-ten teens say they think they have little (40%) or no control (20%) over the personal information that social media companies collect about them. Some 22% of teens think their parents are extremely or very worried about them using social media.***</span>
     
-13. Select a whole group share-out/discussion strategy from the [Instructional Strategies](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_Instructional Strategies.pdf) [Teacher
+13. Select a whole group share-out/discussion strategy from the [Instructional Strategies](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_Instructional Strategies.pdf) [Teacher
 Resource](../download/resources.md) to discuss the answers to the evaluation questions.
 
-14. Inform students that they will engage in the Time-Use Participatory Sensing campaign ([LMR_U1_Campaign_Time_Use](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_Campaign_Time_Use.pdf)) and will
+14. Inform students that they will engage in the Time-Use Participatory Sensing campaign ([LMR_U1_Campaign_Time_Use](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_Campaign_Time_Use.pdf)) and will
 begin to collect data about their own time use.
 
     **<u>Reminder:</u>** Once logged into the app or the browser-based version, students may go to

@@ -5,7 +5,7 @@ Students will learn to classify distributions in terms of shape, and can suggest
 distribution might be one shape or another.
 
 ###**Materials:**
-1. *Sorting Histograms* handout ([LMR_U1_L11](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L11.pdf)) - one copy per group of 4 students.
+1. *Sorting Histograms* handout ([LMR_U1_L11](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L11.pdf)) - one copy per group of 4 students.
 (This activity comes from the AIMS project, University of Minnesota, J. Garfield.)<br>
     **<u>Advance preparation required:</u>** Needs to be cut into sets (see step 1 in lesson)
 
@@ -24,14 +24,14 @@ distribution might be one shape or another.
 
 ###**Lesson:**
 
-1. Distribute the cutouts from the *Sorting Histograms* handout ([LMR_U1_L11](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L11.pdf)). Give each student team
+1. Distribute the cutouts from the *Sorting Histograms* handout ([LMR_U1_L11](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L11.pdf)). Give each student team
 all of the 24 histograms (can be paper clipped together or put in small zippered bags).
 
-    **<u>Advance preparation required:</u>** Print the *Sorting Histogram*s file ([LMR_U1_L11](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L11.pdf)). Cut each
+    **<u>Advance preparation required:</u>** Print the *Sorting Histogram*s file ([LMR_U1_L11](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L11.pdf)). Cut each
     histogram so that it is on its own piece of paper. Create enough sets for each team to have all 24
     histograms. They can be paper clipped together, or put in small zippered bags.
     
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L11.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U1_L11](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L11.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L11.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U1_L11](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L11.pdf)</div>
 
 2. Inform students that the type of data being measured is indicated on the horizontal axis, and the
 vertical axis represents how many observations are in each bar.

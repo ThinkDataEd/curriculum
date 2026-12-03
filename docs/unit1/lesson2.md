@@ -4,7 +4,7 @@
 Students will learn how to observe, record, and organize data.
 
 ###**Materials:**
-1. *Stick Figures* cutouts ([LMR_U1_L2](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L2.pdf))
+1. *Stick Figures* cutouts ([LMR_U1_L2](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L2.pdf))
 
     **<u>Advance preparation required:</u>** Needs to be cut into cards (see step 3 in lesson)
 
@@ -29,7 +29,7 @@ Students will learn how to observe, record, and organize data.
     purposes.
 
 ###**Lesson:**
-1. Engage students in a *Think-Pair-Share* (see [Instructional Strategies](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_Instructional Strategies.pdf)) of the *Data Diary* handout
+1. Engage students in a *Think-Pair-Share* (see [Instructional Strategies](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_Instructional Strategies.pdf)) of the *Data Diary* handout
 that the students completed for homework. Ask them to think about the following questions as
 they reflect on their data collection homework:
 
@@ -44,15 +44,15 @@ of people who appear to be completely two-dimensional. Their goal is to **record
 information as possible about these people, and to then **organize** the information in any way they
 choose.
 
-3. Distribute one full set of 8 cards from the *Stick Figures* file ([LMR_U1_L2](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L2.pdf)) to each student team.
+3. Distribute one full set of 8 cards from the *Stick Figures* file ([LMR_U1_L2](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L2.pdf)) to each student team.
 
     **<u>Advance preparation required:</u>**
 
-    Print the *Stick Figures* file ([LMR_U1_L2](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L2.pdf)). The handout can then be cut into the 8 cards. You will
+    Print the *Stick Figures* file ([LMR_U1_L2](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L2.pdf)). The handout can then be cut into the 8 cards. You will
     need enough sets of the cards for each student team to share one full set. For example, if there
     are 5 student teams in a class, then 5 copies of the file will need to be printed so that each team
     gets all 8 cards.
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L2.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U1_L2](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L2.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L2.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U1_L2](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L2.pdf)</div>
 
 
 4. Every student from the team will select one of the cards from the team’s pile of 8 and should
@@ -65,7 +65,7 @@ important that no guidance is given during this portion of the lesson. Students 
 come up with their own schema for organizing the data.
 
 6. Display all the posters around the room and allow students to participate in a Gallery Walk (see
-[Instructional Strategies](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_Instructional Strategies.pdf) in [Teacher Resources](../download/resources.md)) to view other teams’ **representations** of the Stick
+[Instructional Strategies](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_Instructional Strategies.pdf) in [Teacher Resources](../download/resources.md)) to view other teams’ **representations** of the Stick
 Figure data. For each poster, the teams should write either a comment or a question on a sticky
 note and add it to the poster to provide feedback for the original team.
 

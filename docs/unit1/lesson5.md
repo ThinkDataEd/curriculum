@@ -5,7 +5,7 @@ Students will learn the features of a good statistical question.
 
 ###**Materials:**
 1. Post-its
-2. *Statistical Questions Scenarios* handout ([LMR_U1_L5](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L5.pdf))
+2. *Statistical Questions Scenarios* handout ([LMR_U1_L5](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L5.pdf))
 
 ###**Vocabulary:**
 [statistical questions (summary, comparison, association)](../../vocabulary/unit1/#statistical-questions "questions that address variability and can be answered with data"){ .md-button }
@@ -29,7 +29,7 @@ Students will learn the features of a good statistical question.
 
 
 ###**Lesson:**
-1. Entrance Slip (see [Instructional Strategies](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_Instructional Strategies.pdf) in [Teacher Resources](../download/resources.md)): Each student should submit a
+1. Entrance Slip (see [Instructional Strategies](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_Instructional Strategies.pdf) in [Teacher Resources](../download/resources.md)): Each student should submit a
 ticket that displays the 4 components of the Data Cycle.
 
 2. Inform students that they will learn about what makes a good statistical question. Ask them to recall the definition of a statistical question: 
@@ -45,7 +45,7 @@ ticket that displays the 4 components of the Data Cycle.
 4. In pairs, ask students to analyze each question using the definition of a statistical question and
 come to an agreement about which one is a statistical question.
 
-5. Using Agree/Disagree (see [Instructional Strategies](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_Instructional Strategies.pdf) in [Teacher Resources](../download/resources.md)), ask a pair of students
+5. Using Agree/Disagree (see [Instructional Strategies](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_Instructional Strategies.pdf) in [Teacher Resources](../download/resources.md)), ask a pair of students
 for their results. Discuss why the first question **IS NOT** a statistical question (<span style="color:grey">***there is only one
 possible value so there is no variability in the data***</span>) and why the second question **IS** a statistical question (<span style="color:grey">***not all students are the
 same age. The ages vary, so there is variability in the data***</span>).
@@ -114,9 +114,9 @@ same age. The ages vary, so there is variability in the data***</span>).
 
 14. Ask the Reporters of selected teams to share their revised statistical question(s). Students in the audience will listen to the presentations and provide feedback about each team’s statistical question(s). Be sure to discuss disagreements before moving on to different questions.
 
-    Additional practice: Students can practice identifying types of statistical questions and rewriting them to be good statistical questions using the *Statistical Questions Scenarios* handout ([LMR_U1_L5](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L5.pdf)). This can be done in groups during class or individually for homework.
+    Additional practice: Students can practice identifying types of statistical questions and rewriting them to be good statistical questions using the *Statistical Questions Scenarios* handout ([LMR_U1_L5](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L5.pdf)). This can be done in groups during class or individually for homework.
     
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L5.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U1_L5](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L5.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L5.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U1_L5](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L5.pdf)</div>
 
 15. Inform students that, in the next lesson, they will begin using the Data Cycle to learn about their food habits. To prepare for this, students should begin collecting the “Nutrition Facts” labels from foods/snacks they typically eat.
 

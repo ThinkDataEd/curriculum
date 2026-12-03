@@ -71,7 +71,7 @@ around monitoring their data tables.
 
 8. Select a few data tables to display and share with the entire class.
 
-9. Explain the *Anonymous Author* strategy to students (see [Instructional Strategies](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_Instructional Strategies.pdf) in [Teacher
+9. Explain the *Anonymous Author* strategy to students (see [Instructional Strategies](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_Instructional Strategies.pdf) in [Teacher
 Resources](../download/resources.md)).
 
 10. Display the data tables and ask students to engage in the *Anonymous Author* strategy. You may
