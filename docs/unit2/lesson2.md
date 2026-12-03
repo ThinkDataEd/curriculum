@@ -5,11 +5,11 @@ Students will learn that values that gather around the center of a distribution 
 value is also referred to as the mean, or average.
 
 ###**Materials:**
-1. *Pennies on a Ruler* handout ([LMR_U2_L2_A](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_A.pdf))
+1. *Pennies on a Ruler* handout ([LMR_U2_L2_A](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_A.pdf))
 
     **Digital Option:** IDS Balancing Point app
 
-    *Balancing Point* handout ([LMR_U2_L2_B](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_B.pdf))
+    *Balancing Point* handout ([LMR_U2_L2_B](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_B.pdf))
 
 2. Markers (1 for each table)
 
@@ -25,7 +25,7 @@ value is also referred to as the mean, or average.
     ([https://portal.thinkdataed.org](https://portal.thinkdataed.org "https://portal.thinkdataed.org"){:target="_blank"}) before it can be exported and printed. Students will keep for use in
     subsequent lessons (see step 9 of lesson).
 
-7. *Mr. Jones Mile Run Times* handout ([LMR_U2_L2_C](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_C.pdf))
+7. *Mr. Jones Mile Run Times* handout ([LMR_U2_L2_C](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_C.pdf))
 
 ###**Vocabulary:**
 [measures of central tendency (or center)](../../vocabulary/unit2/#measures-of-central-tendency-or-center "a central or typical value for a probability distribution"){ .md-button } 
@@ -71,15 +71,15 @@ the numbers. Then divide by how many numbers there are.***</span>
 6. Another way to find the mean is to find the **balancing point** of a distribution. They will learn about
 the balancing point via the activity in steps 7 and 8 below.
 
-7. Distribute the *Pennies on a Ruler* handout ([LMR_U2_L2_A](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_A.pdf)) along with a marker, ruler, tape, and 6
+7. Distribute the *Pennies on a Ruler* handout ([LMR_U2_L2_A](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_A.pdf)) along with a marker, ruler, tape, and 6
 pennies to each table group. If you prefer to not print the document, you can project it on the
 board instead.
 
-    **<u>Note:</u>** Alternatively, you can substitute the digital version of this activity using the *Balancing Point* handout ([LMR_U2_L2_B](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_B.pdf)). The Balancing Point App is located on the [IDS Portal](https://portal.thinkdataed.org "https://portal.thinkdataed.org"{:target="_blank"}) - select the Explore tab dropdown, click on Applications, then select the Balancing Point App.
+    **<u>Note:</u>** Alternatively, you can substitute the digital version of this activity using the *Balancing Point* handout ([LMR_U2_L2_B](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_B.pdf)). The Balancing Point App is located on the [IDS Portal](https://portal.thinkdataed.org "https://portal.thinkdataed.org"{:target="_blank"}) - select the Explore tab dropdown, click on Applications, then select the Balancing Point App.
 
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_A.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L2_A](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_A.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_A.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L2_A](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_A.pdf)</div>
 
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_B.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L2_B](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_B.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_B.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L2_B](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_B.pdf)</div>
 
 8. Guide the students through the handout and have them share their findings throughout the
 activity. Be sure to emphasize the idea that <u>the mean of a distribution can be identified by finding
@@ -152,10 +152,10 @@ One team of students will give a brief talk to discuss what they think the 3 mos
 day were.
 
 ###<p style="background: black; color: white; text-align: center;">**Homework**</p>
-Students should complete the *Mr. Jones Mile Run Times* handout ([LMR_U2_L2_C](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_C.pdf)) for homework. They
+Students should complete the *Mr. Jones Mile Run Times* handout ([LMR_U2_L2_C](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_C.pdf)) for homework. They
 can practice finding the mean of distributions by determining a balancing point for the data. Answers
 to the handout are below. <br> **<u>Note:</u>** The mean values in part (3) do NOT need to be exact.
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_C.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L2_C](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L2_C.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_C.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L2_C](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L2_C.pdf)</div>
 
 
 1. What kind of plots did Mr. Jones create for his classes? <span style="color:grey">***Answer: Histograms.***</span>

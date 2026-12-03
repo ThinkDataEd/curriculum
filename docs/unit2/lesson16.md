@@ -9,7 +9,7 @@ Students will learn what a Normal distribution is and learn how to identify a No
 
     **<u>Note:</u>** Show only the first 41 seconds of the video.
 
-2. Graphics from the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L16.pdf))
+2. Graphics from the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L16.pdf))
 
 3. Projector to display plots
 
@@ -30,15 +30,15 @@ Students will learn what a Normal distribution is and learn how to identify a No
 1. Remind students that in [Unit 1](../unit1/overview.md), [Lesson 11](../unit1/lesson11.md) (*What Shape Are You In?*), they sorted histograms into
 groups based on their shapes.
 
-2. The *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L16.pdf)) contains some of the unimodal **bell-shaped** distributions from
-the original handout of that lesson (*Sorting* Histograms handout ([LMR_U1_L11](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 1_v_6.0/LMR_U1_L11.pdf))).
+2. The *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L16.pdf)) contains some of the unimodal **bell-shaped** distributions from
+the original handout of that lesson (*Sorting* Histograms handout ([LMR_U1_L11](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit1/LMR_U1_L11.pdf))).
     
     **<u>Note:</u>** You do not need the original handout from [Unit 1](../unit1/overview.md) – all relevant plots have been compiled in
-    the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L16.pdf)) for accessibility. Six plots are included: SAT Math, SAT Verb,
+    the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L16.pdf)) for accessibility. Six plots are included: SAT Math, SAT Verb,
     ACT Mathematics, ACT Reading, ACT English, and ACT Science Reasoning.
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L16.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L16.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L16.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L16.pdf)</div>
 
-3. Display the group of bell-shaped distributions from page 1 of the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L16.pdf)) to
+3. Display the group of bell-shaped distributions from page 1 of the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L16.pdf)) to
 the class and ask the students:
 
     100. What characteristic does this particular group share? <span style="color:grey">***Answer: All of these plots are unimodal
@@ -48,7 +48,7 @@ the class and ask the students:
     might this term be used? <span style="color:grey">***Answer: The histograms look very similar to the shape of a bell.***</span>
 
 4. To show the similarities between the shape of a bell and the shape of these distributions, a clip-art
-image (shown here) has been included in the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L16.pdf)) on page 2.
+image (shown here) has been included in the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L16.pdf)) on page 2.
 
     <center><img src="../../img/21604.png" /></center>
 
@@ -67,14 +67,14 @@ But the result is a curve that looks like the one in the “Bunnies” video. In
 like the plot shown below.
 
     **<u>Note:</u>** You can either draw the diagram below on the board or display it via a projector – the
-    image can be found on page 2 of the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L16.pdf)).
+    image can be found on page 2 of the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L16.pdf)).
 
     <center><img src="../../img/21607.png" /></center>
 
 8. Explain that normal distributions are good for describing some populations of people. For
 example, people’s heights are often considered to be normally distributed. Display the famous
 Frank Anscombe photograph (shown below) via a projector. The graphic can be found on page 2
-of the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L16.pdf)). Inform the students that this photo was taken of a group of
+of the *Normal Plots* file ([LMR_U2_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L16.pdf)). Inform the students that this photo was taken of a group of
 randomly selected college women who stood in height order.
 
     <center><img src="../../img/21608.png" /></center>

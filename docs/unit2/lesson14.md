@@ -6,7 +6,7 @@ They will understand that these differences are usually small.
 
 ###**Materials:**
 
-1. [*LMR_Titanic_Strips*](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_Titanic_Strips.pdf)
+1. [*LMR_Titanic_Strips*](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_Titanic_Strips.pdf)
 
     <u>**Advance preparation required:**</u> Cut strips based on number of students (see step 8 in lesson)
 
@@ -52,13 +52,13 @@ much on your age, gender, and wealth.
 7. Inform the students that we are going to look at whether the amount of money a passenger paid
 for his/her cabin (the fare price) had anything to do with whether or not he/she survived.
 
-8. Each student will need a strip from the [*LMR_Titanic_Strips*](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_Titanic_Strips.pdf) file—see below for instructions.
+8. Each student will need a strip from the [*LMR_Titanic_Strips*](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_Titanic_Strips.pdf) file—see below for instructions.
 
     **<u>Advance preparation required:</u>** The Titanic Strips LMR contains data from 40 actual passengers on the titanic. Each strip
     represents the data from one passenger: the left hand side shows the fare paid and right hand
     side contains the survival information of that passenger after the collision. Cut the LMR into strips
     such that the fare price is attached to the survivor status for each of the 40 observations.
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_Titanic_Strips.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_Titanic_Strips](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_Titanic_Strips.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_Titanic_Strips.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_Titanic_Strips](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_Titanic_Strips.pdf)</div>
 
 9. 40 strips were created for large classes. If your class has less than 40 students, assign the
 students to two groups such that roughly 40% of them are in the survivor group (15/40 = 37.5% ≈

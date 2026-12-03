@@ -4,7 +4,7 @@
 Students will learn how to merge two datasets and ask statistical questions about the merged data.
 
 ###**Materials:**
-1. *Tangible Data Merging* file ([LMR_U2_L15](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L15.pdf))
+1. *Tangible Data Merging* file ([LMR_U2_L15](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L15.pdf))
 
     **<u>Advance preparation required:</u>** Needs to be cut into strips (see step 5 of lesson)
 
@@ -41,12 +41,12 @@ out the different personality colors?***</span>
 4. In order to answer the above questions, we will need to merge our class’s 2 datasets together
 (*Personality Color* and *Stress/Chill*). In order to do this, we will be practicing how to merge datasets today.
 
-5. Print out the material from the *Tangible Data Merging* file ([LMR_U2_L15](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L15.pdf)). Use a different color of
+5. Print out the material from the *Tangible Data Merging* file ([LMR_U2_L15](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L15.pdf)). Use a different color of
 paper for each of the two datasets. For example, Data Set 1 could be on plain white paper and
 Data Set 2 could be on blue paper. Cut the paper by creating horizontal strips of each observation
 of data. For example, from the screenshot below, of the first page of Dataset 1, you would create 12 different strips of paper, one
 for each observation.
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L15.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L15](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L15.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L15.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L15](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L15.pdf)</div>
 
 
 6. Hand each student in the class a strip of paper. Ask them to try to find someone with the other

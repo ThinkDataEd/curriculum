@@ -5,7 +5,7 @@ Students will understand how AND/OR probabilities are defined and will be able t
 to compute these probabilities.
 
 ###**Materials:**
-1. *Compound Probabilities* handout ([LMR_U2_L11](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L11.pdf))
+1. *Compound Probabilities* handout ([LMR_U2_L11](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L11.pdf))
 
 2. Blue sticky notes
 
@@ -135,8 +135,8 @@ students record their own definitions of AND/OR probabilities based on the activ
 completed. <span style="color:grey">***Answer: A compound probability is the probability of some combination of events
 occurring.***</span>
 
-14. Distribute the *Compound Probabilities* handout ([LMR_U2_L11](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L11.pdf)).
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L11.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L11](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L11.pdf)</div>
+14. Distribute the *Compound Probabilities* handout ([LMR_U2_L11](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L11.pdf)).
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L11.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L11](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L11.pdf)</div>
 
 15. Pass out a blue sticky note to each student who plays a sport and a gold sticky note to each student who does not play a sport.
 
@@ -159,14 +159,14 @@ choose exactly one option): Vanilla, Chocolate or Rocky Road.
     number.
 
 20. Instruct the students to work in pairs to answer the questions on the *Compound Probabilities*
-handout ([LMR_U2_L11](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L11.pdf)).
+handout ([LMR_U2_L11](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L11.pdf)).
 
 ###**Class Scribes:**
 One team of students will give a brief talk to discuss what they think the 3 most important topics of the
 day were.
 
 ###<p style="background: black; color: white; text-align: center;">**Homework & Next Day**</p>
-If not completed in class, students should finish the *Compound Probabilities* handout ([LMR_U2_L11](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L11.pdf)).
+If not completed in class, students should finish the *Compound Probabilities* handout ([LMR_U2_L11](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L11.pdf)).
 
 ***<center>[<u>LAB 2D: Queue It Up!</u>](lab2d.md)</center>***
 

@@ -4,9 +4,9 @@
 Students will learn that standard deviation is another way to measure variability.
 
 ###**Materials:**
-1. *How Far Apart?* handout ([LMR_U2_L4](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L4.pdf)) – completed during [Lesson 4](lesson4.md)
+1. *How Far Apart?* handout ([LMR_U2_L4](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L4.pdf)) – completed during [Lesson 4](lesson4.md)
 
-2. *How Far Apart? (with standard deviation – SD)* handout ([LMR_U2_L17](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L17.pdf))
+2. *How Far Apart? (with standard deviation – SD)* handout ([LMR_U2_L17](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L17.pdf))
 
 3. Projector to display visuals using RStudio
 
@@ -56,7 +56,7 @@ variability. The standard deviation is similar to the mean absolute deviation (M
 deviation squares the distances of each data point from the mean. Both methods result in positive
 measurements because distance is always positive.
 
-9. Ask students to recall that they calculated MAD values in the *How Far Apart?* handout ([LMR_U2_L4](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L4.pdf))
+9. Ask students to recall that they calculated MAD values in the *How Far Apart?* handout ([LMR_U2_L4](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L4.pdf))
 during [Lesson 4](lesson4.md) of this unit.
 
 10. Show and discuss the formula for calculating the standard deviation of a dataset:
@@ -72,8 +72,8 @@ during [Lesson 4](lesson4.md) of this unit.
     is called the “sample estimate of the standard deviation.”)
 
 11. Guide the class to complete the *How Far Apart? (with standard deviation -- SD)* handout
-([LMR_U2_L17](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L17.pdf)) to calculate standard deviations of the dotplots using the formula listed above.
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L17.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L17](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L17.pdf)</div>
+([LMR_U2_L17](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L17.pdf)) to calculate standard deviations of the dotplots using the formula listed above.
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L17.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L17](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L17.pdf)</div>
 
     <span style="color:grey">***Answers: Plot (a) – SD = 1.0847 candies; Plot (c) – SD = 1.3770 candies***</span>
 

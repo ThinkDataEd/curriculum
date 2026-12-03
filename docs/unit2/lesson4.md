@@ -9,7 +9,7 @@ number of observations in the dataset.
 ###**Materials:**
 1. Masking tape (or painter’s tape) – approximately 4-5 feet long – one for each student team
 
-2. *How Far Apart?* handout ([LMR_U2_L4](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L4.pdf)) – will be used again in [Lesson 17](lesson17.md)
+2. *How Far Apart?* handout ([LMR_U2_L4](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L4.pdf)) – will be used again in [Lesson 17](lesson17.md)
 
 3. Exported, printed, and reproduced class’s *Personality Color* survey data
 
@@ -109,11 +109,11 @@ to add up all the absolute distances from each point to the mean.***</span>
 16. To practice using this formula with actual data, students will calculate and compare the MAD
 values for 2 distributions.
 
-17. Distribute the *How Far Apart?* handout ([LMR_U2_L4](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L4.pdf)), which contains 2 of the dotplots - plots (a)
-and (c) from the *Where is the Middle?* handout ([LMR_U2_L3_B](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L3_B.pdf)) used in [Lesson 3](lesson3.md). As before, the dotplots depict the number of candies eaten by a group of 17 high school students on different days
+17. Distribute the *How Far Apart?* handout ([LMR_U2_L4](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L4.pdf)), which contains 2 of the dotplots - plots (a)
+and (c) from the *Where is the Middle?* handout ([LMR_U2_L3_B](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L3_B.pdf)) used in [Lesson 3](lesson3.md). As before, the dotplots depict the number of candies eaten by a group of 17 high school students on different days
 of the week. The means are also given.
 
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L4.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L4](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L4.pdf)</br>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L4.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L4](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L4.pdf)</br>
     </div>
 
 

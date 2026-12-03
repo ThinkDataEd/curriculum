@@ -15,7 +15,7 @@ compute and interpret another measure of spread: the IQR.
 
 4. Markers
 
-5. *Ages of Oscar Winners* handout ([LMR_U2_L5](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L5.pdf))
+5. *Ages of Oscar Winners* handout ([LMR_U2_L5](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L5.pdf))
 
 ###**Vocabulary:**
 [boxplot](../../vocabulary/unit2/#boxplot "A special type of diagram showing Quartiles 1, 2 and 3 (where the data can be split into quarters) in a box, with lines extending to the lowest and highest values"){ .md-button }
@@ -158,6 +158,6 @@ One team of students will give a brief talk to discuss what they think the 3 mos
 day were.
 
 ###<p style="background: black; color: white; text-align: center;">**Homework**</p>
-Students should complete the *Ages of Oscar Winners* handout ([LMR_U2_L5](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L5.pdf)) for homework using their
+Students should complete the *Ages of Oscar Winners* handout ([LMR_U2_L5](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L5.pdf)) for homework using their
 newly acquired knowledge of boxplots. <br> **<u>Note:</u>** Page 2 of the handout is an answer key for teacher reference only.
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L5.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L5](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 2_v_6.0/LMR_U2_L5.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L5.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U2_L5](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit2/LMR_U2_L5.pdf)</div>
