@@ -4,7 +4,7 @@
 Students will learn how to collect random samples from a population in order to estimate a parameter.
 
 ###**Materials:**
-1. *Populations & Samples* handout ([LMR_U3_L10_A](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L10_A.pdf))
+1. *Populations & Samples* handout ([LMR_U3_L10_A](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L10_A.pdf))
 
 2. RStudio
 
@@ -12,7 +12,7 @@ Students will learn how to collect random samples from a population in order to 
 
 4. Dotplot titled “Percent of Students Who Have Met Friends Online”
 
-5. *Parameters & Statistics* handout ([LMR_U3_L10_B](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L10_B.pdf))
+5. *Parameters & Statistics* handout ([LMR_U3_L10_B](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L10_B.pdf))
 
 ###**Vocabulary:**
 [population](../../vocabulary/unit3/#population "consists of all of the people we want to learn something about"){ .md-button }
@@ -97,13 +97,13 @@ following two questions:
 
 4. Select pairs to share their responses to the questions and let students revise their responses.
 
-5. Distribute the *Populations & Samples* handout ([LMR_U3_L10_A](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L10_A.pdf)), which contains survey results from
+5. Distribute the *Populations & Samples* handout ([LMR_U3_L10_A](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L10_A.pdf)), which contains survey results from
 other Pew Research Center reports. Give students time to determine the population and sample
 for each scenario, and then have them verify their results with a partner.
 
     **<u>Note:</u>** Page 2 of the handout is an answer key for teacher reference.
 
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L10_A.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U3_L10_A](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L10_A.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L10_A.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U3_L10_A](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L10_A.pdf)</div>
 
 6. State that we want to know the percentage of students in our class that have made friends online,
 but we don’t want to ask every single student. Instead, we would like to ask only 10 students and
@@ -209,10 +209,10 @@ One team of students will give a brief talk to discuss what they think the 3 mos
 day were.
 
 ###<p style="background: black; color: white; text-align: center;">**Homework**</p>
-Students should complete the *Parameters & Statistics* handout ([LMR_U3_L10_B](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L10_B.pdf)) for homework.
+Students should complete the *Parameters & Statistics* handout ([LMR_U3_L10_B](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L10_B.pdf)) for homework.
 
 **<u>Note:</u>** Page 2 of the handout is an answer key for teacher reference.
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L10_B.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe>
-    <br>[LMR_U3_L10_B](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L10_B.pdf)</div> 
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L10_B.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe>
+    <br>[LMR_U3_L10_B](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L10_B.pdf)</div> 
 
 

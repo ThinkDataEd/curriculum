@@ -5,7 +5,7 @@ Students will understand the need for data to be stored in different ways - spec
 sense for web data to be formatted as XML.
 
 ###**Materials:**
-1. *Online Data-ing* handout ([LMR_U3_L20_C](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L20_C.pdf))
+1. *Online Data-ing* handout ([LMR_U3_L20_C](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L20_C.pdf))
 
     **<u>Note:</u>** This should have been completed during the previous class.
 
@@ -14,7 +14,7 @@ sense for web data to be formatted as XML.
 
     **<u>Note:</u>** Open with Google Chrome or Firefox browsers, NOT with Safari.
 
-3. *Mountains – HTML vs. XML* handout ([LMR_U3_L21](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L21.pdf))
+3. *Mountains – HTML vs. XML* handout ([LMR_U3_L21](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L21.pdf))
 
 4. XML Viewer found at: <br> [https://jsonformatter.org/xml-viewer](https://jsonformatter.org/xml-viewer "https://jsonformatter.org/xml-viewer"){:target="_blank"}
 
@@ -33,7 +33,7 @@ sense for web data to be formatted as XML.
 
 ###**Lesson:**
 1. Allow time for student teams to present their findings from the *Online Data-ing* handout
-([LMR_U3_L20_C](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L20_C.pdf)) if there was not sufficient time during the previous lesson.
+([LMR_U3_L20_C](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L20_C.pdf)) if there was not sufficient time during the previous lesson.
 
 2. Remind students that in the previous lesson they learned about a variety of ways that data can be
 presented online.
@@ -64,12 +64,12 @@ way we see data in RStudio. Then, create a class brainstorm from the student pai
     the data they scraped during [Lab 3E](lab3e.md).
 
 7. Once students figure out that the XML is just the same data as the website they scraped during
-[Lab 3E](lab3e.md), distribute the *Mountains – HTML vs. XML* handout ([LMR_U3_L21](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L21.pdf)), which displays both
+[Lab 3E](lab3e.md), distribute the *Mountains – HTML vs. XML* handout ([LMR_U3_L21](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L21.pdf)), which displays both
 HTML and XML versions of the data.
 
-    **<u>Note:</u>** Provide an electronic copy of [LMR_U3_L21](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L21.pdf) for students to easily copy/paste the code later in the lesson. The handout only includes the first 3 mountains.
+    **<u>Note:</u>** Provide an electronic copy of [LMR_U3_L21](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L21.pdf) for students to easily copy/paste the code later in the lesson. The handout only includes the first 3 mountains.
 
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L21.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U3_L21](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L21.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L21.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U3_L21](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L21.pdf)</div>
 
 8. Ask student pairs to answer the following:
 

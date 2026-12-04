@@ -8,7 +8,7 @@ be collected from the class experiment and make predictions about the outcome.
 1. Article: PsyBlog’s *Time Perception: How Your Brain Experiences Time* found at:<br>
     [https://www.spring.org.uk/2025/01/time-perception-brain.php](https://www.spring.org.uk/2025/01/time-perception-brain.php "https://www.spring.org.uk/2025/01/time-perception-brain.php"){:target="_blank"}
 
-2. *Experiment Predictions* handout ([LMR_U3_L4](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L4.pdf))
+2. *Experiment Predictions* handout ([LMR_U3_L4](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L4.pdf))
 
 ###**Vocabulary:**
 [theory](../../vocabulary/unit3/#theory "an idea used to explain a situation"){ .md-button }
@@ -68,7 +68,7 @@ believe that there will be differences.
 9. Then, ask those students who believe there are differences, how small or large they think the
 difference will be.
 
-10. Distribute the *Experiment Predictions* handout ([LMR_U3_L4](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L4.pdf)) and, in pairs, have students discuss
+10. Distribute the *Experiment Predictions* handout ([LMR_U3_L4](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L4.pdf)) and, in pairs, have students discuss
 and complete the answers for the handout.
 
     **<u>Note:</u>** What will the distribution of time perceptions look like? <span style="color:grey">***Answer: The distributions will likely have
@@ -76,7 +76,7 @@ and complete the answers for the handout.
     longer than 60 seconds. Appropriate plots to use will include histograms, dotplots or
     boxplots.***</span>
 
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L4.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U3_L4](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L4.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L4.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U3_L4](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L4.pdf)</div>
 
 11. Using *Anonymous Author*, select student work to share with the whole class.
 

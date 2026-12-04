@@ -8,9 +8,9 @@ discern whether the evidence presented is based on anecdotes or data.
 1. Hans Rosling’s video *How Not to Be Ignorant About the World* found at
 [https://www.ted.com/talks/hans_and_ola_rosling_how_not_to_be_ignorant_about_the_world](https://www.ted.com/talks/hans_and_ola_rosling_how_not_to_be_ignorant_about_the_world "https://www.ted.com/talks/hans_and_ola_rosling_how_not_to_be_ignorant_about_the_world"){:target="_blank"}
 
-2. *Miracle at the KK Café* Article ([LMR_Miracle_Cafe](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_Miracle_Cafe.pdf))
+2. *Miracle at the KK Café* Article ([LMR_Miracle_Cafe](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_Miracle_Cafe.pdf))
 
-3. *Can Trophy Hunting Actually Help Conservation?*  Article ([LMR_Trophy_Hunting_Conservation](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_Trophy_Hunting_Conservation.pdf))
+3. *Can Trophy Hunting Actually Help Conservation?*  Article ([LMR_Trophy_Hunting_Conservation](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_Trophy_Hunting_Conservation.pdf))
 
 ###**Vocabulary:**
 [anecdote](../../vocabulary/unit3/#anecdote "stories that someone tells about his/her own experience or the experience of someone he/she knows"){ .md-button }
@@ -101,11 +101,11 @@ information and tell a story.
 on anecdotes or data. Then inform students that they will analyze two articles to find out if their
 claims are based on anecdotes or data.
 
-9. Students will read one of two articles, *Miracle at the KK Cafe* ([LMR_Miracle_Cafe](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_Miracle_Cafe.pdf)) or *Can Trophy Hunting Actually
-Help Conservation*? ([LMR_Trophy_Hunting_Conservation](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_Trophy_Hunting_Conservation.pdf)) to analyze whether the claims each makes are based on anecdotes or data.
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_Miracle_Cafe.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_Miracle_Cafe](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_Miracle_Cafe.pdf)</div>
+9. Students will read one of two articles, *Miracle at the KK Cafe* ([LMR_Miracle_Cafe](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_Miracle_Cafe.pdf)) or *Can Trophy Hunting Actually
+Help Conservation*? ([LMR_Trophy_Hunting_Conservation](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_Trophy_Hunting_Conservation.pdf)) to analyze whether the claims each makes are based on anecdotes or data.
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_Miracle_Cafe.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_Miracle_Cafe](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_Miracle_Cafe.pdf)</div>
 
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_Trophy_Hunting_Conservation.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_Trophy_Hunting_Conservation](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_Trophy_Hunting_Conservation.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_Trophy_Hunting_Conservation.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_Trophy_Hunting_Conservation](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_Trophy_Hunting_Conservation.pdf)</div>
 
     <u>**Note:**</u> These articles, although published in 2002 and 2014, effectively demonstrate the difference in using anecdotes versus data to support claims. Please don't hesitate to utilize any additional articles that are more up-to-date or pertain to subjects that are particularly aligned with your student interests.
 

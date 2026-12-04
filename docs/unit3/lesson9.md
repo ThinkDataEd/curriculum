@@ -13,7 +13,7 @@ types of questions are used in a survey, and how a survey is conducted.
     Video: *Family Feud* video clip titled “Family Feud – Comeback of the Century” found at:<br>
     [https://www.youtube.com/watch_popup?v=ofQkOfeg60g](https://www.youtube.com/watch_popup?v=ofQkOfeg60g "https://www.youtube.com/watch_popup?v=ofQkOfeg60g"){:target="_blank"} (bad quality, but happy ending)
 
-2. *Designing a Survey* handout ([LMR_U3_L9](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L9.pdf))
+2. *Designing a Survey* handout ([LMR_U3_L9](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L9.pdf))
 
 ###**Vocabulary:**
 [survey](../../vocabulary/unit3/#survey "an investigation about the characteristics of a given population by means of collecting data from a sample of that population and estimating their characteristics through the systematic use of statistical methodology"){ .md-button }
@@ -103,10 +103,10 @@ scenario as a class to try to answer the following research question:
 
     **What are ‘families’ in the United States?**
 
-12. Distribute the Designing a Survey handout ([LMR_U3_L9](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L9.pdf)) and let students fill in the boxes for
+12. Distribute the Designing a Survey handout ([LMR_U3_L9](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L9.pdf)) and let students fill in the boxes for
 “Research Topic” <span style="color:grey">***(Families)***</span> and “Research Question” <span style="color:grey">***(What are ‘families’ in the United
 States?)***</span>.
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L9.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U3_L9](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L9.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L9.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U3_L9](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L9.pdf)</div>
 
 13. Inform students that the left side of the handout will be completed as a class, and then student
 teams will work together to complete the right side.

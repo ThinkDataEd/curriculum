@@ -6,7 +6,7 @@ campaign creation lesson. They will use RStudio to make graphical representation
 summaries of their data to answer their question.
 
 ###**Materials:**
-1. *End of Unit 3 Project: Analyzing Our Own Campaign Data* ([LMR_U3_End_of_Unit_Project](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_End_of_Unit_Project.pdf))
+1. *End of Unit 3 Project: Analyzing Our Own Campaign Data* ([LMR_U3_End_of_Unit_Project](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_End_of_Unit_Project.pdf))
 
 **<center>End of Unit 3 Project</center>**
 **<center>Analyzing Our Own Campaign Data</center>**

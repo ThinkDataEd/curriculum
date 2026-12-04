@@ -6,7 +6,7 @@ Students will apply what they have learned about experiments and shuffling.
 ###**Materials:**
 1. Computers
 
-2. Practicum: *TB or Not TB* ([LMR_U3_TB_or_Not_TB](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_Practicum_TB_or_Not_TB.pdf))
+2. Practicum: *TB or Not TB* ([LMR_U3_TB_or_Not_TB](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_Practicum_TB_or_Not_TB.pdf))
 
 **<center>Practicum</center>**
     
@@ -51,7 +51,7 @@ outcomes given by a chance model (in which Streptomycin has no effect on TB).
         tb <- readHTMLTable(tb_url, which = 1)
         names(tb) <- c("treatment", "outcome")
         
-    <u>**Note:**</u> Alternatively, you can upload and import the CSV file ([tb.csv](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/tb.csv)) of the data into your RStudio project.
+    <u>**Note:**</u> Alternatively, you can upload and import the CSV file ([tb.csv](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/tb.csv)) of the data into your RStudio project.
 
 2. Second, determine the percentages of subjects in the study that died and the percentages of
 the subjects that recovered for each group.

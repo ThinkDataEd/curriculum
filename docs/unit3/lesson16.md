@@ -9,7 +9,7 @@ writing sensor questions.
 
 2. Sticky notes
 
-3. *Sensor or Survey?* handout ([LMR_U3_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L16.pdf))
+3. *Sensor or Survey?* handout ([LMR_U3_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L16.pdf))
 
 ###**Vocabulary:**
 [Participatory Sensing](../../vocabulary/unit3/#participatory-sensing "an approach to data collection and interpretation in which individuals, acting alone or in groups, use their personal mobile devices and web services to systematically explore interesting aspects of their worlds ranging from health to culture"){ .md-button }
@@ -79,12 +79,12 @@ locations are good candidates for PS. Some questions might be answered by both.
     question could be done with a survey based on a random sample from the population of all high
     school students.
 
-12. Distribute the *Sensor or Survey?* ([LMR_U3_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L16.pdf)) handout. In teams, students will determine whether
+12. Distribute the *Sensor or Survey?* ([LMR_U3_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L16.pdf)) handout. In teams, students will determine whether
 a sensor or survey is better for a given research scenario.
 
     **<u>Note:</u>** Page 2 of the handout is an answer key for teacher reference.
     
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L16.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U3_L16](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit 3_v_6.0/LMR_U3_L16.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L16.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U3_L16](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit3/LMR_U3_L16.pdf)</div>
 
 13. Once the teams have completed the handout, assign each team one research scenario from the
 *Sensor or Survey* activity.
