@@ -5,7 +5,7 @@ Students will estimate the line of best fit for a height and arm span dataset us
 a modeling tool.
 
 ###**Materials:**
-1. *The Spaghetti Line* handout ([LMR_U4_L9](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L9.pdf))
+1. *The Spaghetti Line* handout ([LMR_U4_L9](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L9.pdf))
 
     **<u>Advance preparation required:</u>** Cut out plots prior to beginning the lesson (see step 2 in lesson)
 

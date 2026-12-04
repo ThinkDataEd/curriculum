@@ -6,7 +6,7 @@ Students will apply their learning of the third and fourth units of the curricul
 ###**Materials:**
 1. Computers
 
-2. *End of Unit 4 Project: Modeling a Community Issue* ([LMR_U4_End_of_Unit_Project](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_End_of_Unit_Project.pdf))
+2. *End of Unit 4 Project: Modeling a Community Issue* ([LMR_U4_End_of_Unit_Project](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_End_of_Unit_Project.pdf))
 
 **<center>End of Unit 4 Project</center>**
 **<center>Modeling a Community Issue</center>**

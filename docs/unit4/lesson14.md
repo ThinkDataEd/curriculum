@@ -4,13 +4,13 @@
 Students will see that different variables can be used to make predictions about the same outcome (response variable) and consider whether combining these variables could improve prediction accuracy.
 
 ###**Materials:**
-1. *Advertising Plots Part 1* handout ([LMR_U4_L14_A](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L14_A.pdf))
+1. *Advertising Plots Part 1* handout ([LMR_U4_L14_A](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L14_A.pdf))
 
-2. *Advertising Plots Part 2* handout ([LMR_U4_L14_B](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L14_B.pdf))
+2. *Advertising Plots Part 2* handout ([LMR_U4_L14_B](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L14_B.pdf))
 
 3. *Article: How Long Can a Spinoff Like ‘Better Call Saul’ Last?*<br>
     [http://fivethirtyeight.com/features/how-long-can-a-spinoff-like-better-call-saul-last/](http://fivethirtyeight.com/features/how-long-can-a-spinoff-like-better-call-saul-last/ "http://fivethirtyeight.com/features/how-long-can-a-spinoff-like-better-call-saul-last/"){:target="_blank"} <br>
-    **<u>Note:</u>** If the article does not load, a PDF version is available [[here](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L14_Better_Call_Saul.pdf)].
+    **<u>Note:</u>** If the article does not load, a PDF version is available [[here](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L14_Better_Call_Saul.pdf)].
 
 ###**Vocabulary:**
 [market](../../vocabulary/unit4/#market "refers to the live streaming of trade-related data; it encompasses a range of information such as price, bid/ask quotes and market volume"){ .md-button }
@@ -30,7 +30,7 @@ predict spinoff success?
 2. Next, using the *Talking to the Text* instructional strategy, ask students to read the article titled: *How Long Can a Spinoff Like Better Call Saul Last?*
 
     **<u>Note:</u>** If this is the first time using this strategy with your students, make sure you model/explain it
-    before they begin reading it. See [Instructional Strategies](../IDS_Curriculum_v_5.0/4_IDS_Teacher Resources_v_5.0/TR_Instructional Strategies.pdf) in [Teacher Resources](../download/resources.md) for a description.
+    before they begin reading it. See [Instructional Strategies](../IDS_Curriculum/4_IDS_Teacher_Resources/TR_Instructional Strategies.pdf) in [Teacher Resources](../download/resources.md) for a description.
 
 3. After reading the article, ask students to discuss three *Talking to the Text* responses with a
 partner. You may set a time limit for each student to share with his/her partner.
@@ -61,11 +61,11 @@ responses to the discussion questions.
     100. Does each method of advertisement have a similar effect? Or are some methods more
     effective than others?
 
-7. Distribute the 3 plots from the *Advertising Plots Part 1* handout ([LMR_U4_L14_A](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L14_A.pdf)) and inform the students about the data using the details below:
+7. Distribute the 3 plots from the *Advertising Plots Part 1* handout ([LMR_U4_L14_A](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L14_A.pdf)) and inform the students about the data using the details below:
 
     <img src="../../img/41407.png" /><div align="right">*(Plots are presented separately in the LMR)*</div>
 
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L14_A.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U4_L14_A](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L14_A.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L14_A.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U4_L14_A](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L14_A.pdf)</div>
 
     100. These 3 plots show the number of items sold by a retailer (in 200 different markets) and the amount of money the company spent on *TV*, *Radio* and *Newspaper* advertisements.
 
@@ -101,11 +101,11 @@ responses to the discussion questions.
     100. Which type of advertisement is the most strongly correlated with the number of units
     sold? How can you tell? <span style="color:grey">***Answer: Plot A, TV advertisements, appears to be the most strongly correlated with the number of units sold. We can tell because the points are more closely packed/together than in plots B or C.***</span>
 
-12. Distribute the *Advertising Plots Part 2* handout ([LMR_U4_L14_B](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L14_B.pdf)), which contains plots A-C, but now include the line of best fit.
+12. Distribute the *Advertising Plots Part 2* handout ([LMR_U4_L14_B](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L14_B.pdf)), which contains plots A-C, but now include the line of best fit.
 
     <img src="../../img/41412.png" /><div align="right">*(Plots are presented separately in the LMR)*</div>
 
-    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L14_B.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U4_L14_B](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L14_B.pdf)</div>
+    <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://curriculum.thinkdataed.org/IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L14_B.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U4_L14_B](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L14_B.pdf)</div>
 
 13. Ask students to recall from [Lesson 7](lesson7.md) that a method statisticians use to figure out which predicted values is closest to the actual data is the mean squared error (MSE).
 
