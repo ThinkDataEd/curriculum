@@ -81,7 +81,7 @@ lesson):
 
     100. Do you think this classification tree is too specific to the training data?
 
-10. Inform the students that they should now use the **test data** on page 2 of the handout to try to classify 5 *mystery players* into one of the two leagues. They should record the classification that their tree outputs in the data table on page 2 of the *Make Your Own Decision Tree* handout ([LMR_U4_L17](../IDS_Curriculum_v_5.0/2_IDS_LMRs_v_6.0/IDS_LMR_Unit4_v_7/LMR_U4_L17.pdf)).
+10. Inform the students that they should now use the **test data** on page 2 of the handout to try to classify 5 *mystery players* into one of the two leagues. They should record the classification that their tree outputs in the data table on page 2 of the *Make Your Own Decision Tree* handout ([LMR_U4_L17](../IDS_Curriculum/2_IDS_LMRs/IDS_LMR_Unit4/LMR_U4_L17.pdf)).
 
 11. Let the students compare their decision trees and league assignments with one another.
 Hopefully, there will be a bit of variety in terms of the trees and the classifications.
